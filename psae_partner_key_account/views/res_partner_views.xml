@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record model="ir.actions.act_window" id="key_accounts">
+        <field name="name">Key Accounts</field>
+        <field name="res_model">res.partner</field>
+        <field name="view_mode">list,form</field>
+        <field name="domain">[("is_key_account", "=", True)]</field>
+    </record>
+
+    <menuitem id="menu_key_accounts" name="Key Accounts" parent="contacts.menu_contacts" action="key_accounts" sequence="20"/>
+</odoo>
