@@ -9,6 +9,7 @@ class ResPartner(models.Model):
             ('retail', "Retail"),
             ('wholesale', "Wholesale"),
             ('distributor', "Distributor"),
+            ('government', "Government"),
         ],
         string="Customer Segment",
     )
