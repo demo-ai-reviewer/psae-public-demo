@@ -1,0 +1,13 @@
+{
+    "name": "PSAE CI local",
+    "description": "Every Python file compiles and every XML file parses",
+    "steps": [
+        {
+            "name": "lint",
+            "job_type": "command",
+            "command": "python3 /opt/psae/ci-lint.py /data/build/{{exports}}",
+            "check_logs": ["ERROR"],
+            "expected_logs": ["psae ci-lint done"]
+        }
+    ]
+}
